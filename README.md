@@ -24,15 +24,13 @@ student
 
 # 👋 สวัสดี ฉันชื่อ(Pinchanok Nuenoi)
 
-ยินดีต้อนรับการแนะนําตัว  GitHub Profile ของเฉัน
+ยินดีต้อนรับการแนะนําตัว  GitHub Profile ของฉัน
 
 สวัสดีค่ะหนูชื่อ ปิ่นชนก เนื้อน้อย ชื่อเล่นชื่อโบนัส  Pinchanok nuenoi (Bonus) ตอนนี้หนูอายุ17ค่ะ หนูกําลังศึกษาอยู่ที่วิทลัยเทคนิดกระบี่ แผนกวิชาเทคโนโลยีสารสนเทศ
 
 ---
 - 🎓 สถานะ : นักเรียน
 - 🌍 ที่อยู่ : จังหวัดกระบี่ ประเทศไทย
-- 💻 สนใจด้านการเขียนโปรแกรมและพัฒนาแอปพลิเคชัน
-- 📚 กำลังศึกษาเกี่ยวกับ Python, PHP, HTML, MySQL และ Flutter
 
 ### 🛠️ ทักษะและโปรแกรมที่ใช้งาน
 
@@ -42,11 +40,14 @@ student
 - HTML
 - MySQL
 - Dart / Flutter
-- 🖼️ กิจกรรมที่เคยทํามา 
+- 🖼️ กิจกรรมที่เคยทํามา
+   เป็นช่างภาพแผนก
+  เข้าร่วมกิจกรรมSEED DREATOR
+  ถวายพระพรเฉลิมพระพรรษา
 
-<p align="center"> <img src="IMG_8434.JPG" width="350" alt=""/> <img src="images/project2.png" width="350" alt="เป็นช่างภาพแผนก"/> </p>
-
-<p align="center"> <img src="images/project3.png" width="350" alt="ผลงานที่ 3"/> <img src="images/project4.png" width="350" alt="ผลงานที่ 4"/> </p>
+<p align="center"> <img src="IMG_8434.JPG" width="350" alt=""/> <img src="images/project2.png" width="350" alt=""/> </p>
+<p align="center"> <img src="Capture1.PNG" width="350" alt=""/> <img src="images/project4.png" width="350" alt=""/> </p>
+<p align="center"> <img src="Capture2.PNG" width="350" alt=""/> <img src="images/project4.png" width="350" alt=""/> </p>
 🏆 เกียรติบัตรที่เคยได้รับ
 
 เป็นที่รวบรวมเกียรติบัตรและกิจกรรมที่เคยเข้าร่วม
