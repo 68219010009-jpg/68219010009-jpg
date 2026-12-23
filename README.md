@@ -44,7 +44,7 @@ student
 - Dart / Flutter
 - 🖼️ กิจกรรมที่เคยทํามา 
 
-<p align="center"> <img src="IMG_8434.JPG" width="350" alt="เป็นช่างภาพแผนก"/> <img src="images/project2.png" width="350" alt="ผลงานที่ 2"/> </p>
+<p align="center"> <img src="IMG_8434.JPG" width="350" alt=""/> <img src="images/project2.png" width="350" alt="เป็นช่างภาพแผนก"/> </p>
 
 <p align="center"> <img src="images/project3.png" width="350" alt="ผลงานที่ 3"/> <img src="images/project4.png" width="350" alt="ผลงานที่ 4"/> </p>
 🏆 เกียรติบัตรที่เคยได้รับ
