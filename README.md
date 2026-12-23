@@ -4,7 +4,6 @@ Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-912
 student
 -------
 
-ขอให้เรียนเก่ง
 
 * 🌍  I'm based in krabi Thailand
 * ✉️  You can contact me at [68219010009@kbtc.ac.th](mailto:68219010009@kbtc.ac.th)
@@ -22,84 +21,37 @@ student
 
 <a href="http://www.github.com/bonus"><img src="https://github-readme-stats.vercel.app/api?username=bonus&show_icons=true&hide=&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&show_icons=true" alt="bonus's GitHub stats" /></a>
 
-# Hi! 👋 I'm Pinchanok Nuenoi
 
-### 🌷 Student | Beginner Developer | Creative Learner
+# 👋 สวัสดี ฉันชื่อ(Pinchanok Nuenoi)
 
-Welcome to my GitHub Profile!
+ยินดีต้อนรับการแนะนําตัว  GitHub Profile ของเฉัน
 
-My name is **Pinchanok Nuenoi**. I am a student from Krabi, Thailand. I am interested in technology, programming, and application development. I enjoy learning new skills, creating projects, and improving my programming abilities.
+สวัสดีค่ะหนูชื่อ ปิ่นชนก เนื้อน้อย ชื่อเล่นชื่อโบนัส  Pinchanok nuenoi (Bonus) ตอนนี้หนูอายุ17ค่ะ หนูกําลังศึกษาอยู่ที่วิทลัยเทคนิดกระบี่ แผนกวิชาเทคโนโลยีสารสนเทศ
 
-**"Never stop learning and keep improving yourself!"** 💗
+---
+- 🎓 สถานะ : นักเรียน
+- 🌍 ที่อยู่ : จังหวัดกระบี่ ประเทศไทย
+- 💻 สนใจด้านการเขียนโปรแกรมและพัฒนาแอปพลิเคชัน
+- 📚 กำลังศึกษาเกี่ยวกับ Python, PHP, HTML, MySQL และ Flutter
 
-### 🙋‍♀️ About Me
+### 🛠️ ทักษะและโปรแกรมที่ใช้งาน
 
-- 🎓 I am a student.
-- 🌍 Based in Krabi, Thailand.
-- 💻 Interested in Web Development and App Development.
-- 📚 Currently learning Python, PHP, HTML, MySQL, and Flutter.
-- 🎨 Interested in UI/UX Design using Figma and Photoshop.
-- 🚀 My goal is to become a better programmer and developer.
-- ✨ My motto: Keep learning, keep growing!
+**ภาษาโปรแกรมและการพัฒนา**
+- Python
+- PHP
+- HTML
+- MySQL
+- Dart / Flutter
+### 📫 ช่องทางการติดต่อ
 
-### 🛠️ Skills & Technologies
+- 📧 อีเมล : 68219010009@kbtc.ac.th
+- 🌐 GitHub : https://github.com/bonus
+- เบอร์โทร 0962462154
+- 📍 จังหวัดกระบี่ ประเทศไทย
 
-- **Programming:** Python, PHP, Dart
-- **Web Development:** HTML, MySQL
-- **Tools:** Visual Studio Code, GitHub
-- **Design:** Figma, Photoshop
-- **Other:** Arduino, Linux, Google Cloud, WordPress
+---
 
-### 💼 My Projects & Portfolio
-
-Here are some projects and assignments I have worked on during my studies.
-
-**1. 🛍️ Store Management System**
-- Developed a basic store management application.
-- Created buttons for displaying products and checking prices.
-- Practiced Flutter UI and programming logic.
-
-**2. 🍜 Menu List Application**
-- Created a menu data model using Dart.
-- Used `List<Menu>` to store menu information.
-- Displayed menu items using `ListView.builder`.
-
-**3. 🏝️ Tourist Attractions Application**
-- Developed a Flutter application to recommend tourist attractions.
-- Displayed images from URLs.
-- Practiced using Column, Container, and SizedBox.
-
-**4. ⭐ Satisfaction Survey Application**
-- Created a satisfaction survey application using AppSheet.
-- Designed evaluation categories and user-friendly interfaces.
-
-**5. 🗄️ PHP & MySQL Projects**
-- Practiced connecting PHP with MySQL.
-- Created basic data display and editing functions.
-- Practiced managing information in a database.
-
-### 🎯 My Goals
-
-- Improve my programming skills.
-- Learn more about Flutter and Web Development.
-- Create useful applications.
-- Build a professional portfolio.
-- Gain more experience through real-world projects.
-
-### 📫 Contact Me
-
-- Email: 68219010009@kbtc.ac.th
-- GitHub: [@bonus](https://github.com/bonus)
-
-### 🌐 Socials
-
-<p align="left">
-<a href="https://github.com/bonus">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-</p>
-
-### 📊 My GitHub Stats
+### 📊 สถิติ GitHub ของฉัน
 
 <p align="center">
 <img src="https://github-readme-stats.vercel.app/api?username=bonus&show_icons=true&theme=tokyonight" />
@@ -110,6 +62,8 @@ Here are some projects and assignments I have worked on during my studies.
 </p>
 
 ---
+
 <p align="center">
-⭐ Thank you for visiting my profile! ⭐
+🌸 ขอบคุณที่อ่านจนจบนะคะ 🌸
+
 </p>
