@@ -52,7 +52,7 @@ student
 เป็นที่รวบรวมเกียรติบัตรและกิจกรรมที่เคยเข้าร่วม
 
 <p align="center">
-<img src="IMG_0595.PNG" width="350" alt="เกียรติบัตรใบที่ 1"/>
+<img src="IMG_0595.PNG" width="200" alt="เกียรติบัตรใบที่ 1"/>
 <img src="images/certificate2.jpg" width="350" alt="เกียรติบัตรใบที่ 2"/>
 </p>
 
