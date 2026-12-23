@@ -61,7 +61,7 @@ student
 </p>
 
 <p align="center">
-<img src="images/certificate3.jpg" width="350" alt="เกียรติบัตรใบที่ 3"/>
+<img src="images/certificate3.jpg" width="350" alt=""/>
 </p>
 ### 📫 ช่องทางการติดต่อ
 
