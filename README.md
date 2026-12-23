@@ -53,7 +53,11 @@ student
 
 <p align="center">
 <img src="IMG_0595.PNG" width="200" alt="เกียรติบัตรใบที่ 1"/>
-<img src="images/certificate2.jpg" width="350" alt="เกียรติบัตรใบที่ 2"/>
+<img src="IMG_0596.PNG" width="200" alt="เกียรติบัตรใบที่ 2"/>
+<img src="IMG_0597.PNG" width="200" alt="เกียรติบัตรใบที่ 2"/>
+<img src="IMG_0599.PNG" width="200" alt="เกียรติบัตรใบที่ 2"/>
+<img src="IMG_0600.PNG" width="200" alt="เกียรติบัตรใบที่ 2"/>
+<img src="Thai Digital Skills Certificate.png" width="200" alt="เกียรติบัตรใบที่ 2"/>
 </p>
 
 <p align="center">
