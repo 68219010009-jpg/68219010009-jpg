@@ -47,12 +47,12 @@ student
 <p align="center"> <img src="images/project1.png" width="350" alt="ผลงานที่ 1"/> <img src="images/project2.png" width="350" alt="ผลงานที่ 2"/> </p>
 
 <p align="center"> <img src="images/project3.png" width="350" alt="ผลงานที่ 3"/> <img src="images/project4.png" width="350" alt="ผลงานที่ 4"/> </p>
-🏆 เกียรติบัตรและรางวัล (Certificates & Awards)
+🏆 เกียรติบัตรที่เคยได้รับ
 
-เป็นพื้นที่รวบรวมเกียรติบัตรและกิจกรรมที่เคยเข้าร่วม เพื่อแสดงถึงความสามารถ ประสบการณ์ และการพัฒนาตนเอง
+เป็นที่รวบรวมเกียรติบัตรและกิจกรรมที่เคยเข้าร่วม
 
 <p align="center">
-<img src="images/certificate1.jpg" width="350" alt="เกียรติบัตรใบที่ 1"/>
+<img src="" width="350" alt="เกียรติบัตรใบที่ 1"/>
 <img src="images/certificate2.jpg" width="350" alt="เกียรติบัตรใบที่ 2"/>
 </p>
 
